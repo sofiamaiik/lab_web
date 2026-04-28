@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="CV Софія - студентка кібербезпеки">
+    <meta name="keywords" content="кібербезпека, студентка, HTML, Git, мережі">
+    <meta name="author" content="Софія">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Софія</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Софія</h1>
+    <p><strong>Студентка спеціальності "Кібербезпека"</strong></p>
+    <hr>
+</header>
+
+<nav>
+    <h2>Навігація</h2>
+    <ul>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#education">Освіта</a></li>
+        <li><a href="#skills">Навички</a></li>
+        <li><a href="#experience">Досвід</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+    </ul>
+</nav>
+
+<!-- КНОПКА ТЕМИ -->
+<button id="themeToggle">Змінити тему</button>
+
+<main>
+
+<section id="about">
+    <h2>Про мене</h2>
+    <p>
+        Я студентка спеціальності "Кібербезпека", зацікавлена у сфері інформаційної безпеки,
+        аналізу вразливостей та захисту комп’ютерних мереж.
+        Відповідальна, уважна до деталей та постійно вдосконалюю свої технічні навички.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Освіта</h2>
+    <article>
+        <h3>Бакалаврат</h3>
+        <p>Спеціальність: Кібербезпека</p>
+        <p>Рік вступу: 2023</p>
+    </article>
+</section>
+
+<section id="skills">
+    <h2>Професійні навички</h2>
+    <ul>
+        <li>Створення веб-сторінок за допомогою HTML</li>
+        <li>Робота з системою контролю версій Git</li>
+        <li>Основи мережевих технологій (TCP/IP, DNS, HTTP)</li>
+        <li>Базові знання інформаційної безпеки</li>
+        <li>Робота з операційною системою Windows</li>
+    </ul>
+
+    <h3>М’які навички</h3>
+    <ol>
+        <li>Аналітичне мислення</li>
+        <li>Командна робота</li>
+        <li>Швидке навчання</li>
+        <li>Відповідальність</li>
+    </ol>
+</section>
+
+<section id="experience">
+    <h2>Досвід роботи</h2>
+    <article>
+        <h3>Навчальні проєкти</h3>
+        <p>
+            Виконання лабораторних робіт з програмування та веб-розробки.
+            Створення HTML-сторінок відповідно до стандартів.
+            Робота з Git-репозиторіями та створення комітів.
+        </p>
+    </article>
+</section>
+
+<!-- КОМЕНТАРІ З СЕРВЕРА -->
+<section>
+    <h2>Коментарі роботодавців</h2>
+    <div id="comments"></div>
+</section>
+
+<section id="contacts">
+    <h2>Контактна інформація</h2>
+    <address>
+        Email: example@email.com <br>
+        Телефон: +380000000000 <br>
+        Місто: Львів
+    </address>
+</section>
+
+</main>
+
+<footer>
+    <hr>
+    <div id="storageData"></div>
+    <p>&copy; 2026 Софія. Всі права захищені.</p>
+</footer>
+
+<!-- МОДАЛЬНЕ ВІКНО -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Зворотній зв'язок</h2>
+        <form action="https://formspree.io/f/xlgovnan" method="POST">
+            <input type="text" name="name" placeholder="Ім'я" required><br>
+            <input type="email" name="email" placeholder="Email" required><br>
+            <input type="tel" name="phone" placeholder="Телефон"><br>
+            <textarea name="message" placeholder="Повідомлення"></textarea><br>
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
